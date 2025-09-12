@@ -28,7 +28,7 @@ export interface IParserResponse {
     // video links contained in the article
     videos: string[],
     // weather the page is an index page
-    is_index: boolean,
+    // is_index: boolean, // cannot support this yet
     // weather the page is an article
     is_article: boolean,
     // URL of the first image found in the page body (article) if any
@@ -73,7 +73,6 @@ async function parser(url: string, timeoutMilliseconds: number): Promise<IParser
             word_count:     metadata?.length ?? 0,
             images:         (resMetascraper.image) ? [resMetascraper.image] : [],
             videos:         (resMetascraper.video) ? [resMetascraper.video] : [],
-            is_index:       false, // TODO: cannot tell this reliably
             is_article:     isProbablyReaderable(document),
             top_image_url:  resMetascraper.image ?? "",
             mime_type:      response.headers.get("content-type")?.split(";")[0] ?? "",
