@@ -1,0 +1,27 @@
+{
+  "name": "open-pocket-parser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "start": "node dist/src/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "tsc-alias": "^1.8.16",
+    "typescript": "^5.9.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdulrahim2002/open-pocket-article-parser.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/abdulrahim2002/open-pocket-article-parser/issues"
+  },
+  "homepage": "https://github.com/abdulrahim2002/open-pocket-article-parser#readme",
+  "author": "Abdul Rahim",
+  "license": "MIT",
+  "type": "module"
+}
