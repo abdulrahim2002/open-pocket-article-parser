@@ -70,7 +70,7 @@ async function parser(url: string, timeoutMilliseconds: number): Promise<IParser
             resolved_url:   response.url,
             resolved_title: resMetascraper.title ?? "",
             excerpt:        resMetascraper.description ?? "",
-            word_count:     metadata?.length ?? 0,
+            word_count:     metadata?.textContent?.split(" ").length ?? 0,
             images:         (resMetascraper.image) ? [resMetascraper.image] : [],
             videos:         (resMetascraper.video) ? [resMetascraper.video] : [],
             is_article:     isProbablyReaderable(document),
