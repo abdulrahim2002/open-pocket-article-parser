@@ -1,13 +1,25 @@
 {
-  "name": "open-pocket-parser",
+  "name": "@open-pocket/article-parser",
   "version": "1.0.0",
   "description": "",
-  "main": "src/index.js",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
   "scripts": {
     "build": "tsc && tsc-alias",
     "start": "node dist/src/index.js"
   },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "happy-dom": "^18.0.1",
+    "html-to-text": "^9.0.5",
+    "metascraper": "^5.49.2",
+    "metascraper-description": "^5.49.2",
+    "metascraper-image": "^5.49.2",
+    "metascraper-title": "^5.49.2",
+    "metascraper-video": "^5.49.2"
+  },
   "devDependencies": {
+    "@types/html-to-text": "^9.0.4",
     "@types/node": "^24.3.1",
     "tsc-alias": "^1.8.16",
     "typescript": "^5.9.2"
