@@ -24,6 +24,9 @@
     "tsc-alias": "^1.8.16",
     "typescript": "^5.9.2"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/abdulrahim2002/open-pocket-article-parser.git"
