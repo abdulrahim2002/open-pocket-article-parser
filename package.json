@@ -1,28 +1,43 @@
 {
   "name": "@open-pocket/article-parser",
-  "version": "1.0.0",
-  "description": "",
+  "version": "1.1.0",
+  "description": "Parse article URLs with SSRF-safe fetching, Readability extraction, and metascraper metadata.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc && tsc-alias",
-    "start": "node dist/src/index.js"
+    "prepack": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20.18.1"
   },
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
     "happy-dom": "^18.0.1",
-    "html-to-text": "^9.0.5",
     "metascraper": "^5.49.2",
     "metascraper-description": "^5.49.2",
     "metascraper-image": "^5.49.2",
     "metascraper-title": "^5.49.2",
-    "metascraper-video": "^5.49.2"
+    "metascraper-video": "^5.49.2",
+    "undici": "^7.30.5"
   },
   "devDependencies": {
-    "@types/html-to-text": "^9.0.4",
     "@types/node": "^24.3.1",
     "tsc-alias": "^1.8.16",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
   },
   "publishConfig": {
     "access": "public"
@@ -31,7 +46,12 @@
     "type": "git",
     "url": "git+https://github.com/abdulrahim2002/open-pocket-article-parser.git"
   },
-  "keywords": [],
+  "keywords": [
+    "article-parser",
+    "metascraper",
+    "open-pocket",
+    "readability"
+  ],
   "bugs": {
     "url": "https://github.com/abdulrahim2002/open-pocket-article-parser/issues"
   },
