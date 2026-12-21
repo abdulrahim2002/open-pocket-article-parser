@@ -50,5 +50,13 @@
     "strict": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
-  }
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "src/tests",
+    "dist",
+    "node_modules"
+  ]
 }
